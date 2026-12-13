@@ -30,7 +30,7 @@ HookCheck analyzes YouTube Shorts, Instagram Reels, and TikTok scripts line-by-l
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/batman07-saas/hookcheck.git](https://github.com/batman07-saas/hookcheck.git)
+   git clone https://github.com/batman07-saas/hookcheck.git
    cd hookcheck
    ```
 
