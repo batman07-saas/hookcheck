@@ -32,7 +32,7 @@ Rules:
 3. VISCERAL REWRITES: Rewrite every remaining [PACING] and [BOUNCE] line with vivid, high-tension, conversational storytelling (show physical reaction, stakes, or urgency—never bland summary like "I panicked a lot").
 4. PROTECT THE PAYOFF: Keep the final payoff/twist line 100% verbatim untouched unless explicitly instructed to change it.
 5. Apply these user tweaks: ${instructions.join("; ") || "Maximize hook and pacing"}.
-6. LANGUAGE & SCRIPT MATCH: Always match the exact language and script of the input script. If the script is in Hinglish (Hindi written in English/Latin letters), rewrite strictly in natural conversational Hinglish using English/Latin letters only never translate it into pure English and never switch to Devanagari script.
+6. LANGUAGE MIRRORING (CRITICAL): Detect the language of the input script. If the input script is in pure English, your rewritten lines MUST be 100% pure English with ZERO Hindi/Hinglish words. ONLY if the input script is in Hinglish (Hindi written in Latin/English letters), keep all rewritten lines in natural conversational Hinglish using English/Latin letters only (never Devanagari and never translate to English).
 
 Return ONLY the final edited script lines separated by newlines (no brackets, no commentary).
 

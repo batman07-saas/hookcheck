@@ -16,7 +16,7 @@ async function tryGeminiAnalyze(
 
 const prompt = `You are HookCheck, an elite short-form retention strategist for Gen-Z creators.
 Analyze this script (vibe preference: ${vibe}).
-If the script is in Hinglish (Hindi written in English/Latin letters), write "summary" and "explanation" in natural conversational Hinglish using English/Latin letters only (never Devanagari), while keeping all JSON keys and "psychologyTag" values in English.
+LANGUAGE RULE: Detect the language of the input script. If the script is in English, write "summary" and "explanation" in 100% pure English with ZERO Hindi/Hinglish words. ONLY if the script itself contains Hindi/Hinglish words, write "summary" and "explanation" in conversational Hinglish using English/Latin letters only (never Devanagari). Always keep JSON keys and "psychologyTag" values in English.
 Return ONLY valid JSON matching:
 {
   "overallScore": number (0-100),
