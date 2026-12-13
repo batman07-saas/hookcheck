@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HookCheck — AI Retention Strategist for Short-Form Creators
 
-## Getting Started
+**Live App:** [hookcheck-sigma.vercel.app](https://hookcheck-sigma.vercel.app) *(No sign-up required)*
 
-First, run the development server:
+HookCheck analyzes YouTube Shorts, Instagram Reels, and TikTok scripts line-by-line to catch viewer drop-offs before you hit record—then surgically rewrites only the weak lines while keeping your high-retention lines and personal voice intact.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What It Does
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* **Line-by-Line Retention X-Ray:** Breaks your script into timed beats (`0:00–0:04`, `0:04–0:08`, etc.), scores each line (`0–100`), and flags drop-off triggers like *Throat-Clearing*, *Slow Buildup*, *Zero Open Loop*, and *Cognitive Friction*.
+* **Retention Diagnostics:** Gives an overall retention score alongside separate **3s Hook**, **Mid Pacing**, and **Payoff** scores.
+* **Surgical Script Rewriter:** Rewrites only the weak/bounce lines based on one-tap retention presets or your custom tweak instructions—locking strong lines verbatim so you never lose your voice.
+* **Side-by-Side Redline Diff:** Shows exactly what changed line-by-line with one-click copy for your final script.
+* **Native English & Hinglish Mirroring:** Automatically detects whether your script is in English or Romanized Hinglish and keeps all diagnostics and rewrites in that exact language.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+* **Framework:** Next.js (App Router, TypeScript)
+* **AI Engine:** Google Gemini API (`@google/genai` / REST) with local heuristic fallback
+* **Styling:** Tailwind CSS
+* **Hosting & Analytics:** Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Run Locally
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository:**
+   ```bash
+  git clone https://github.com/batman07-saas/hookcheck.git
+   cd hookcheck
