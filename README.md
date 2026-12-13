@@ -25,7 +25,6 @@ HookCheck analyzes YouTube Shorts, Instagram Reels, and TikTok scripts line-by-l
 
 ---
 
-## Run Locally
 
 ## Run Locally
 
@@ -33,13 +32,21 @@ HookCheck analyzes YouTube Shorts, Instagram Reels, and TikTok scripts line-by-l
    ```bash
    git clone [https://github.com/batman07-saas/hookcheck.git](https://github.com/batman07-saas/hookcheck.git)
    cd hookcheck
-2. **Install dependencies**
-   npm install
-3. **Configure environment variables:**
-   Create a .env.local file in the root directory and add your Gemini API key:
-   Code snippet
-GEMINI_API_KEY=your_gemini_api_key_here
-4. **Start the development server**
-   npm run dev
+   ```
 
- Open http://localhost:3000 in your browser.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables:**
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open http://localhost:3000 in your browser.
